@@ -1,5 +1,8 @@
 # Headroom for macOS
 
+> [!IMPORTANT]
+> **This repository is deprecated and archived.** Its code has moved into [aisk/headroom](https://github.com/aisk/headroom), under [`macos/`](https://github.com/aisk/headroom/tree/master/macos), together with its full history. Please open issues and pull requests there.
+
 A menu bar app that shows how much quota is left in **Antigravity (`agy`)**, **Claude Code**, **Codex**, and **Grok**. A native Swift port of [Headroom for Windows](https://github.com/aisk/headroom).
 
 Headroom never talks to vendor servers itself and never reads your credentials. It asks the CLIs you already have signed in for their usage, using commands that send no prompts and spend no tokens:
